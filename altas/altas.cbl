@@ -8,5 +8,6 @@
        PROCEDURE DIVISION.
        MAIN-PROCEDURE.
            DISPLAY "ESTE ES EL PROGRAMA DE ALTAS"
+           DISPLAY "LINEA DE PRUEBA"
            STOP RUN.
            
